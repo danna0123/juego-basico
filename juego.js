@@ -36,5 +36,5 @@ function jugar() {
 }
 
 function mostrarResumen() {
-    alert("Juego Terminado\n\nAciertos: " + aciertos + "\nPuntos Totales: " + puntos);
+    console.log("Juego Terminado\n\nAciertos: " + aciertos + "\nPuntos Totales: " + puntos);
 }
